@@ -14,10 +14,10 @@
 | `.github/ISSUE_TEMPLATE/feature_request.yml` | 100644 | 1,652 | 54 | `231488cd4ca2df7bbc466755dd3206f11c95975b` | SOURCE-VERIFIED |
 | `.github/dependabot.yml` | 100644 | 814 | 27 | `58ddf528590ac1c90104f05e5641459feaa53827` | SOURCE-VERIFIED |
 | `.github/pull_request_template.md` | 100644 | 1,049 | 45 | `e380dd4e0d876c1f7ea43303e2ae2e61f6c3cdcf` | SOURCE-VERIFIED |
-| `.github/workflows/ci.yml` | 100644 | 17,569 | 461 | `2fe25e0ce88cb75838729c58eb3da6d00db3613a` | SOURCE-VERIFIED |
-| `.github/workflows/pr-title.yml` | 100644 | 755 | 33 | `3f3c1b4b2401d1b4b63670d55664bb2e3a507eb9` | SOURCE-VERIFIED |
-| `.github/workflows/publish-extension.yml` | 100644 | 9,488 | 238 | `fb11a0777aa136657dfb962a331b04d25c5c2dcb` | SOURCE-VERIFIED |
-| `.github/workflows/update-badges.yml` | 100644 | 5,201 | 132 | `d3bf738fd3e51ec44fc800eaf05f54997dffd2b1` | SOURCE-VERIFIED |
+| `.github/workflows/ci.yml` | 100644 | 24,588 | — | `79cbf4d0835327f67fec623b3b41651f41ed72f4` | SOURCE-VERIFIED |
+| `.github/workflows/pr-title.yml` | 100644 | 712 | — | `ee43fc0a6a2c6beb914756a0b8877a24abcd75d3` | SOURCE-VERIFIED |
+| `.github/workflows/publish-extension.yml` | 100644 | 4,850 | — | `713dc93fbd4a8f5d2c5f37cebdbf37587615205d` | SOURCE-VERIFIED |
+| `.github/workflows/update-badges.yml` | 100644 | 5,041 | — | `1c46d700a07cece5a31ff618ccc9804a95b78553` | SOURCE-VERIFIED |
 
 ## Coverage
 
@@ -35,7 +35,7 @@
 
 | Path | Mode | Bytes | Lines | Blob SHA | Review scope |
 |---|---:|---:|---:|---|---|
-| `package.json` | 100644 | 5,961 | 181 | `e35a0486bed33310ba73b61f0737b76f20f77cc7` | Root lifecycle/script entry points: `prepare`, `vercel:prepare`, tests and package verification |
+| `package.json` | 100644 | 6,020 | — | `66efe28fd2927466c5f8283c6e26fe63da427079` | Root lifecycle/script entry points: `prepare`, `vercel:prepare`, tests and package verification |
 | `server/package.json` | 100644 | 479 | 23 | `f3e7e63e1920d6804eec70c5104914c436269351` | Workspace lifecycle/script surface |
 | `webview-ui/package.json` | 100644 | 1,113 | 44 | `3729872b2736eaf6b66c608c1b40f4e24c25d2fb` | Workspace lifecycle/script surface |
 | `scripts/assemble-vercel-output.mjs` | 100644 | 2,672 | 89 | `70391faa6cb171577bb02aff6e4a6e13963399ae` | Static Vercel output and config generation |
@@ -77,3 +77,8 @@ These are branch-specific remediation identities, not replacements for the histo
 Action tag references were resolved to upstream GitHub tag commits before pinning: checkout v7 `3d3c42e5aac5ba805825da76410c181273ba90b1`; setup-node v7 `949feb2413d6458794dcd2491c4babbbce0c15c1`; upload-artifact v7 `cf430e030ddbb5b0abf93d22962f4752f3646cd9`; cache v5 `caa296126883cff596d87d8935842f9db880ef25`; semantic-pull-request v6 `66e72920af32222769c386d81f89656ebcb6d6d5`; dynamic-badges v1.8.0 `0e50b8bad39e7e1afd3e4e9c2b7dd145fad07501`. Existing publisher actions were already pinned.
 
 All changes are SOURCE-VERIFIED from the remediation branch; no workflow run or parser/linter execution is available. BUILD-008–BUILD-014 remain OPEN pending verification and settings gates.
+
+
+## 2026-12-12 — GOV-EVIDENCE-RECON-001
+
+Historical main identity rows above corrected to the actual main tree. For corrected rows, line counts are omitted rather than borrowing remediation counts; remediation identities remain in the separate delta section. Main snapshot `9bae9d46d536674f0e66152a8836038b31819b32`; remediation `4d29e1654b0d6a7bd3dacf3773e02265ab0069a1`. No source review or execution repeated.
