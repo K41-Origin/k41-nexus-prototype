@@ -58,3 +58,8 @@ The static webview lifecycle trace reused the server's existing 135/135 source a
 ## Targeted lifecycle continuation — GOV-E2E-004
 
 The targeted E2E cross-module trace adds **F-09** to the server-owned findings: the `SessionEnd(clear|resume)` grace timeout is not retained/cancelled by `HookEventHandler.dispose()`, while `AgentRuntime.stop()` documents a stop-and-preserve-state contract. See [server DEEP-AUDIT](../../server/DEEP-AUDIT.md#f-09--sessionend-grace-timer-survives-hookeventhandler-disposal) and [E2E cross-module trace](../../e2e/DEEP-AUDIT.md#81-lifecycle-and-hook-execution). This is static evidence only; the normal full-dispose and CLI process-exit paths narrow the practical trigger. No source/test was modified or executed.
+
+
+## 2026-12-12 — GOV-EVIDENCE-RECON-001
+
+Current main snapshot `9bae9d46d536674f0e66152a8836038b31819b32`: 135/135 historical path/blob pairs unchanged. Per-file identities appended to the owning FILE-REFERENCE. Preserve findings and existing cross-layer gaps; no repeat source review.

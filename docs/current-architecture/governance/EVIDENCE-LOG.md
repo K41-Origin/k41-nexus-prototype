@@ -1721,3 +1721,10 @@ No application source, test, binary asset, package or configuration changed. No 
 - `infrastructure/README.md`: `f58b81efcb62638d16f8495abd8c9ba9ac72d291`
 
 **Outcome:** webview file audit closure and source dependency/process ownership documentation are published and fetched back. The dependency map remains IN PROGRESS only for bundle/metafile/package comparison, narrowly scoped symbol-level call paths and authorized runtime lifecycle verification. No tests/build/lint/typecheck/package/runtime experiment was executed.
+
+
+## 2026-12-12 — GOV-EVIDENCE-RECON-001
+
+**Scope:** documentation-only continuity reconciliation. Main source/documentation baseline `9bae9d46d536674f0e66152a8836038b31819b32`, tree `fb96cc7f5edaba267694801d9c4a6dcbad846075`, 933 entries, not truncated. Historical main `56f354f2808ae5aba10b0e1d5892bd9fa7ca095b`: 65 documentation additions, zero changed/deleted blobs. Baseline `b1104a808cf70382c2bd14a94d372d907a500cda`: 18 documentation changes only. Core historical `d0d5de756bb531d4d1fd1d97ee22f092d9feaaf1` and server `f1af3e0c36573e4317143969cf43dde642877ba6`: zero module deltas. Documentation branch `ff15c7a28a515cc85af8e5e2c1f79a0ff362ddb4`: zero non-doc deltas. Remediation branch `4d29e1654b0d6a7bd3dacf3773e02265ab0069a1`: nine non-doc changed blobs (four scripts, four workflows, package.json), no additions/deletions. Existing ledger evidence: webview 459, adapters 8, E2E 47 SHA identities present; scripts 14 and CI 10 historical rows corrected; core 28 and server 135 identities appended. BUILD-001–009 and BUILD-011–014: remediation implementation DOC-RECORDED and branch blob identities TREE-VERIFIED; unmerged, OPEN pending verification. BUILD-010: OPEN, administrator policy/settings evidence required; no source fix claimed. Main remains unchanged. Preserve all IDs and owning deep-audit closure gates.
+
+No application source, workflow, dependencies or tests changed. No tests/build/runtime executed. Historical evidence preserved; full deep-audit reread is not claimed. Publication verification follows PR merge. Next: repository-wide coverage reconciliation, then dependency/infrastructure gaps.

@@ -1,6 +1,6 @@
 # Repository Audit Register
 
-**Status snapshot:** 2026-11-26 — GOV-WEBVIEW-CLOSE-001 and GOV-DEPMAP-003/004. Latest verified canonical snapshot before this documentation-only update: `main@2e35f6df56d32a528c13a9d2f5d65e5db470c644`; recursive tree `dc626a57bc6e0afe64a1dae78e90302adf99af47`, 933 entries, `truncated=false`. Source blobs remain unchanged from the recorded application baseline. Historical module baselines remain individually scoped below.  
+**Historical status snapshot:** 2026-11-26 — GOV-WEBVIEW-CLOSE-001 and GOV-DEPMAP-003/004. Latest verified canonical snapshot before this documentation-only update: `main@2e35f6df56d32a528c13a9d2f5d65e5db470c644`; recursive tree `dc626a57bc6e0afe64a1dae78e90302adf99af47`, 933 entries, `truncated=false`. Source blobs remain unchanged from the recorded application baseline. Historical module baselines remain individually scoped below.  
 **Repository:** `K41-Origin/k41-nexus-prototype`
 **Latest source snapshots:** `main@b1104a808cf70382c2bd14a94d372d907a500cda` (933 tree entries, `truncated=false`); workflow remediation `security/remediate-build-008-009@1b71acd07b48d56527d0ad72e4d5e23713b390a7`. See GOV-INFRA-001, GOV-DEPMAP-001, GOV-ADR-001 and GOV-GAP-CLOSURE-001 in the evidence log.  
 **Governance publication branch:** `docs/hybrid-llm-engine-direction` (historical; PR #1 merged); canonical branch: `main`.  
@@ -72,3 +72,12 @@ IDs are stable. Do not recycle a closed or rejected finding ID.
 - BUILD-008: Vercel PR preview deployment jobs removed from `ci.yml`; preview functionality is suspended until a separately trusted artifact consumer is designed and verified.
 - BUILD-009: manual dispatch is verification-only; publisher jobs run only for published releases and consume the build artifact without checkout/source execution. npm OIDC permission is isolated to its publisher job.
 - Both findings remain OPEN. Verification gates and limitations are owned by [GitHub CI deep audit §10](../github-ci/DEEP-AUDIT.md).
+
+
+## 2026-12-12 — GOV-EVIDENCE-RECON-001
+
+**Current reconciliation snapshot:** `main@9bae9d46d536674f0e66152a8836038b31819b32`; tree `fb96cc7f5edaba267694801d9c4a6dcbad846075`, 933 entries, not truncated. All 701 tracked files in seven primary module roots retain historical main identities. Core/server ledgers now include 163 explicit path/blob pairs. Scripts/CI historical rows corrected separately from remediation deltas. This section supersedes stale remediation next-action wording above.
+
+BUILD-001–009 and BUILD-011–014: remediation implementation DOC-RECORDED and branch blob identities TREE-VERIFIED; unmerged, OPEN pending verification. BUILD-010: OPEN, administrator policy/settings evidence required; no source fix claimed. Main remains unchanged. Preserve all IDs and owning deep-audit closure gates.
+
+**Next continuation:** repository-wide coverage reconciliation outside the seven primary roots, then targeted system dependency and infrastructure gaps. Do not repeat unchanged reviewed source. Execution requires separate authorization.

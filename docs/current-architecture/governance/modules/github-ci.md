@@ -46,3 +46,8 @@ Complete BUILD-010 repository branch-protection/ruleset configuration with an au
 - `publish-extension.yml`: `0b408f04d6b7c47d1405b9259d257fd21bdcb15d` — release-only isolated publishers; manual verification-only.
 - No application source, package manifest, dependency or package script changed.
 - Remediation is not closure: both findings remain OPEN until branch merge and their respective verification gates pass.
+
+
+## 2026-12-12 — GOV-EVIDENCE-RECON-001
+
+BUILD-001–009 and BUILD-011–014: remediation implementation DOC-RECORDED and branch blob identities TREE-VERIFIED; unmerged, OPEN pending verification. BUILD-010: OPEN, administrator policy/settings evidence required; no source fix claimed. Main remains unchanged. Preserve all IDs and owning deep-audit closure gates.

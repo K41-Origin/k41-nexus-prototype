@@ -183,3 +183,39 @@
 ## Inventory reconciliation
 
 The recursive Git tree for `core/` was re-fetched during the second-pass audit. It reports `truncated: false` and exactly 27 blobs under `core/src/` plus `core/asyncapi.yaml` (28 tracked files total). All 27 source paths and the YAML specification were individually fetched successfully in the second pass. Every one of the 27 TypeScript paths appears as a dedicated file-reference heading above. The prior count of 26 files / 25 TypeScript files was incorrect; this corrected count is authoritative for this audited branch snapshot.
+
+
+## 2026-12-12 — GOV-EVIDENCE-RECON-001
+
+Current identity ledger: `main@9bae9d46d536674f0e66152a8836038b31819b32`. All paths match the historical module baseline (zero added/removed/changed). Review scope is inherited from the existing record, not newly performed. Tests remain unexecuted.
+
+| Path | Blob SHA | Evidence |
+|---|---|---|
+| `core/asyncapi.yaml` | `ff1247118819fe68852da11996c660df1726aa66` | TREE-VERIFIED; historical static review |
+| `core/src/adapter.ts` | `af34de4cd31eaa0abff4298968b36c5a97de701f` | TREE-VERIFIED; historical static review |
+| `core/src/assets/build.ts` | `08d04b03d8937558c437dc3de7a9dab06568aad3` | TREE-VERIFIED; historical static review |
+| `core/src/assets/characterSheet.ts` | `d8070f7231d2bc26e3d7ae4ac061c44d0be0fb92` | TREE-VERIFIED; historical static review |
+| `core/src/assets/colorUtils.ts` | `e65673cb8041c4097a1d17d013c7a2a04556dc9c` | TREE-VERIFIED; historical static review |
+| `core/src/assets/constants.ts` | `600dfac29faca1b0de9a81d0901806e0454cf11e` | TREE-VERIFIED; historical static review |
+| `core/src/assets/loader.ts` | `0cbd192c01398fa1f62fcdafd67f85a0882a1266` | TREE-VERIFIED; historical static review |
+| `core/src/assets/manifestUtils.ts` | `236256dd55286644aa27be53194f65b199ae6828` | TREE-VERIFIED; historical static review |
+| `core/src/assets/pngDecoder.ts` | `4a912de0553b57d71476e745fb4c4d4ce3553d3d` | TREE-VERIFIED; historical static review |
+| `core/src/assets/seatedFrame.ts` | `dc6ee02154df275d64e18cf192821b1079a116e3` | TREE-VERIFIED; historical static review |
+| `core/src/assets/types.ts` | `ca0391111e30954ca23703a432c565a4593a0289` | TREE-VERIFIED; historical static review |
+| `core/src/characterProfiles.ts` | `cff5dd116b691471b054b9a74eac44fe51f3c68e` | TREE-VERIFIED; historical static review |
+| `core/src/constants.ts` | `4da3ce4c4bfe12a95324fe8eb4fe468d4cf60ef7` | TREE-VERIFIED; historical static review |
+| `core/src/defaultCharacterProfiles.ts` | `fefcf91d1656e563d4a5fdf81314f002616a5d0f` | TREE-VERIFIED; historical static review |
+| `core/src/directoryCharacters.ts` | `70d6c30250a2272659d5bfb0cc28677828165379` | TREE-VERIFIED; historical static review |
+| `core/src/index.ts` | `efc8aa0a5a7cf56b6a5ef939ac651e68bf2ff84d` | TREE-VERIFIED; historical static review |
+| `core/src/isRecord.ts` | `c4cd1e8ac3180ed62b00350735efba16b693879c` | TREE-VERIFIED; historical static review |
+| `core/src/localId.ts` | `f66ecf00483702c24ed76d8239fc61e654923d1f` | TREE-VERIFIED; historical static review |
+| `core/src/messages.ts` | `2fd177f12327c03ae5bdbc4beb83360121c5f703` | TREE-VERIFIED; historical static review |
+| `core/src/normalizeProjectPath.ts` | `cfb52f58238dccf21989c2dae2764ecfe30c4565` | TREE-VERIFIED; historical static review |
+| `core/src/paletteUtils.ts` | `40b5c98d3bcd818e3355b827af969d55a4110bce` | TREE-VERIFIED; historical static review |
+| `core/src/provider.ts` | `03c25878187aeeea8e710b1abde82c7efaab5ec9` | TREE-VERIFIED; historical static review |
+| `core/src/schemas.ts` | `2a9a364da35a5f95bed8768cfb08f87a2b8e1942` | TREE-VERIFIED; historical static review |
+| `core/src/teamProvider.ts` | `ec694d694068f47677b1052d4c1d747becbe8b2d` | TREE-VERIFIED; historical static review |
+| `core/src/terminalAdapter.ts` | `f153ceeb6fad030d7287fc3bcaf41243e38797f9` | TREE-VERIFIED; historical static review |
+| `core/src/terminalFrames.ts` | `e91f11eac94dac7f1c3f27950c5006e8fee5086c` | TREE-VERIFIED; historical static review |
+| `core/src/transport.ts` | `1af71a0ed5bd0d4354680ea6f3fc7fa3b19ea168` | TREE-VERIFIED; historical static review |
+| `core/src/wardrobeItems.ts` | `8ba819f78037b1a1b3bf0e0bce0073173e673ad4` | TREE-VERIFIED; historical static review |
