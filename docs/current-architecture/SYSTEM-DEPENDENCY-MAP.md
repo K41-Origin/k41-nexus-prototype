@@ -213,3 +213,8 @@ Build/test entry configuration and manifests were additionally fetched for esbui
 5. Inspect generated outputs, bundle metadata, SBOM/licenses, tarball and VSIX only after authorized build/package execution.
 
 No tests, build, typecheck, lint, generation, package, CI dispatch, network experiment, PTY experiment or runtime reproduction was performed in this mapping pass. No application source changed.
+
+
+## GOV-DEPMAP-005 — feature grouping and conditional removal impact (2026-12-14 Asia/Jakarta)
+
+See [Targeted reachability evidence](TARGETED-REACHABILITY-EVIDENCE.md), the scoped supporting ledger for this map: 13 feature groups, conditional removal gates, 97 selected reverse-consumer edges and 334 path/SHA classification rows. The five previously traced lexical closures remain DOC-RECORDED aggregates; full machine-readable adjacency was not retained and is not claimed independently reconstructed. Protect shared contracts, persistence, transport and compatibility; no deletion approved. Actual emitted artifacts and candidate-specific reverse/symbol/host checks remain OPEN. Reuse existing protocol/terminal/lockfile maps; no blanket source re-audit.

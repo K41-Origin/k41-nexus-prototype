@@ -38,3 +38,8 @@ No tests, build, lint, typecheck, generation, package, CI dispatch or runtime ex
 ## GOV-COVERAGE-001 — repository-wide coverage reconciliation (2026-12-13 Asia/Jakarta)
 
 Coverage ledger reconciles the 103 paths outside the seven module roots. Next static scope: entry-point reachability, explicit build/host/config entry points, selected export consumers, dynamic edges and feature/compatibility dependencies required for removal-impact analysis. Reuse GOV-DEPMAP-002/003/004. Build/metafile/package proof remains OPEN. See [coverage ledger](../REPOSITORY-WIDE-COVERAGE-RECONCILIATION.md).
+
+
+## GOV-DEPMAP-005 — feature grouping and conditional removal impact (2026-12-14 Asia/Jakarta)
+
+Feature-level grouping and conditional removal-impact matrix COMPLETE for named scope; [supporting evidence](../../TARGETED-REACHABILITY-EVIDENCE.md) linked from sole cross-module map owner. 97 named reverse-consumer edges and 334 TREE-VERIFIED classification rows. Historical closure totals preserved, full per-edge adjacency/symbol verification and emitted bundle/package/runtime evidence remain OPEN. Next: candidate-specific checks after explicit target-product decisions, controlled technical baseline when authorized. No cleanup authorized.
