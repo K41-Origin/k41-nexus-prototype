@@ -28,3 +28,8 @@ Preserve BUILD-001–BUILD-014 in their owning scripts/CI records; BUILD-001–B
 ## Next action
 
 When authorized, run the controlled verification plan in this order: YAML/actionlint and workflow parser; npm ci/build/typecheck/lint/unit tests; package smoke on Node 20/22 and OS targets; E2E matrix; inspect bundle/tarball/VSIX; reconcile dependency/SBOM/license evidence; then verify GitHub settings and actual workflow outcomes. Do not close existing findings based on static configuration alone.
+
+
+## GOV-COVERAGE-001 — repository-wide coverage reconciliation (2026-12-13 Asia/Jakarta)
+
+Root configuration coverage is now documented in [coverage ledger](../REPOSITORY-WIDE-COVERAGE-RECONCILIATION.md), including local Git hook observations O1/O2, tooling consumers, Knip scope, and icon structure. No executable verification or fixes claimed. Preserve existing BUILD findings; O3 extends BUILD-005 context.

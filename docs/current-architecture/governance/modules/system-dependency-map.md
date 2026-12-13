@@ -33,3 +33,8 @@ Every edge in the owning map identifies source commit, source path, line range a
 5. External GitHub/Environment/ruleset/secret settings.
 
 No tests, build, lint, typecheck, generation, package, CI dispatch or runtime experiment was performed. No application source changed.
+
+
+## GOV-COVERAGE-001 — repository-wide coverage reconciliation (2026-12-13 Asia/Jakarta)
+
+Coverage ledger reconciles the 103 paths outside the seven module roots. Next static scope: entry-point reachability, explicit build/host/config entry points, selected export consumers, dynamic edges and feature/compatibility dependencies required for removal-impact analysis. Reuse GOV-DEPMAP-002/003/004. Build/metafile/package proof remains OPEN. See [coverage ledger](../REPOSITORY-WIDE-COVERAGE-RECONCILIATION.md).

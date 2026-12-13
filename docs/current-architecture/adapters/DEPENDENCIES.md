@@ -1,6 +1,6 @@
 # Adapters Dependencies
 
-**Status:** PARTIAL — adapter-to-host/runtime coupling is documented in [DEEP-AUDIT.md](DEEP-AUDIT.md); a complete dependency inventory and build-enforcement audit are not yet complete.
+**Status:** PARTIAL — adapter-to-host/runtime coupling is documented in [DEEP-AUDIT.md](DEEP-AUDIT.md); static import inventory is recorded in GOV-DEPMAP-003; bundle/build enforcement remains OPEN.
 
 ## Evidence already recorded
 
@@ -12,7 +12,7 @@
 
 ## Remaining scope
 
-- Enumerate all direct and transitive imports from adapters to core/server and VS Code host SDKs.
+- Reuse GOV-DEPMAP-003 static imports; verify named entry-point reachability and bundle/host SDK boundaries only where evidence is missing.
 - Classify runtime, development, optional and platform-only dependencies.
 - Verify package/bundler externalization and dependency boundary enforcement.
 - Trace activation/deactivation and disposal ownership with runtime evidence when authorized.
