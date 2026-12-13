@@ -26,6 +26,7 @@ When documents disagree, do not choose whichever sounds newer. Re-fetch the sour
 |---|---|
 | [Audit register](AUDIT-REGISTER.md) | Consolidated status and entry point for every module |
 | [Audit method](AUDIT-METHOD.md) | Mandatory workflow, evidence levels, SHA/no-duplication rules, finding lifecycle |
+| [Repository-wide coverage ledger](REPOSITORY-WIDE-COVERAGE-RECONCILIATION.md) | 103 paths outside module roots; snapshot coverage and observations |
 | [Evidence log](EVIDENCE-LOG.md) | Dated/session-based record of what was actually fetched, compared, tested, or not tested |
 | [Core audit record](modules/core.md) | Verified core source/docs audit, baseline, findings and open cross-layer questions |
 | [Server audit record](modules/server.md) | Verified server inventory/source reconciliation, findings and runtime/test limitations |
@@ -38,7 +39,7 @@ When documents disagree, do not choose whichever sounds newer. Re-fetch the sour
 | [Infrastructure module record](modules/infrastructure.md) | Integrated build/package/dependency/test/CI audit; PARTIAL |
 | [System dependency map module record](modules/system-dependency-map.md) | Coverage/status pointer for the cross-module map |
 | [Architecture/ADR module record](modules/architecture-adr.md) | Reconciliation of current implementation, three ADRs and future hybrid-engine direction |
-| [Architecture/ADR reconciliation](../../ARCHITECTURE-ADR-RECONCILIATION.md) | Technical comparison; 12 future-engine design decisions remain OPEN |
+| [Architecture/ADR reconciliation](../ARCHITECTURE-ADR-RECONCILIATION.md) | Technical comparison; 12 future-engine design decisions remain OPEN |
 | [Infrastructure audit documents](../infrastructure/README.md) | Integrated build/package/test/CI static audit; PARTIAL, with transitive/bundle/runtime verification OPEN |
 
 ## Existing technical records retained

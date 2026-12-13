@@ -1,6 +1,6 @@
 # Webview UI Module Overview
 
-**Status:** STATIC ARCHITECTURE DOCUMENTED — detailed file/protocol closure remains in progress.  
+**Status:** STATIC ARCHITECTURE DOCUMENTED — file/protocol static coverage is closed for its recorded scope (GOV-WEBVIEW-CLOSE-001); runtime verification remains open.  
 **Baseline:** 4dd14d612fd37d89ffbbc977959f572395c4eec8
 
 ## 1. Runtime entry and composition
@@ -54,4 +54,4 @@ Control-plane messages are described in PROTOCOL-MATRIX.md. Raw terminal frames 
 
 ## 6. Audit status
 
-This overview does not close the 459-file audit. Consult FILE-REFERENCE.md before any further read and DEEP-AUDIT.md for findings, coverage limits and remaining work.
+The 459-file static audit is closed by the owning governance record, not by this overview. Consult FILE-REFERENCE.md before any further read and DEEP-AUDIT.md for findings, coverage limits and remaining work.

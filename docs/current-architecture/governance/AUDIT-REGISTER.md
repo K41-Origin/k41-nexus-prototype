@@ -81,3 +81,8 @@ IDs are stable. Do not recycle a closed or rejected finding ID.
 BUILD-001–009 and BUILD-011–014: remediation implementation DOC-RECORDED and branch blob identities TREE-VERIFIED; unmerged, OPEN pending verification. BUILD-010: OPEN, administrator policy/settings evidence required; no source fix claimed. Main remains unchanged. Preserve all IDs and owning deep-audit closure gates.
 
 **Next continuation:** repository-wide coverage reconciliation outside the seven primary roots, then targeted system dependency and infrastructure gaps. Do not repeat unchanged reviewed source. Execution requires separate authorization.
+
+
+## GOV-COVERAGE-001 — repository-wide coverage reconciliation (2026-12-13 Asia/Jakarta)
+
+Repository now resolves to `k41x0/k41-nexus-prototype`, repository ID `1469538823`; previous owner path is historical. At `main@386365e637e15dccaba35ceb6dea860ef0ffdb1d`, tree `2f44cbc13b06b89c364bdc8afb4a1feabafbfabc`, 804 blobs: 701 existing module ledger paths and 103 other paths. All 103 ledger path/SHA pairs reconciled; 18 newly reviewed static configuration files, 5 historical source evidence reused, 79 documentation records classified at their stated review depth, 1 PNG structure/CRC checked. See [coverage ledger](REPOSITORY-WIDE-COVERAGE-RECONCILIATION.md). This is inventory/ownership completion, not technical or runtime audit closure. Observations O1–O6 are scoped to GOV-COVERAGE-001; preserve existing finding IDs. O3 extends BUILD-005 context, O4/O5 are policy/design items, O6 navigation corrections are included in this publication. Next: targeted entry-point reachability and dependency audit, reusing GOV-DEPMAP-002/003/004; do not repeat the 334-module import inventory. No execution or removal authorized.
