@@ -1733,3 +1733,24 @@ No application source, workflow, dependencies or tests changed. No tests/build/r
 ## GOV-COVERAGE-001 — repository-wide coverage reconciliation (2026-12-13 Asia/Jakarta)
 
 Pinned pre-publication `main@386365e637e15dccaba35ceb6dea860ef0ffdb1d`, tree `2f44cbc13b06b89c364bdc8afb4a1feabafbfabc`, 933 entries, 804 blobs, 129 trees, not truncated. Repository ID unchanged after owner move. Coverage ledger recovered and all 103 unique path/blob SHA pairs compared to the recursive tree without mismatch before publication. The original inspection reviewed 18 configuration files, reused 5 source evidence records, classified 79 documents at their actual review depth and verified PNG structure/CRC for icon.png. See [coverage ledger](REPOSITORY-WIDE-COVERAGE-RECONCILIATION.md) for scoped observations O1–O6 and per-file evidence. Navigation corrections only; no historical findings closed. No source, workflow, config, dependency, test/build/runtime or release operation performed. Publication verification must record the new tree and changed documentation identities separately. Next GOV-DEPMAP targeted reachability, not a repeat import inventory.
+
+
+### GOV-COVERAGE-001 — post-publication verification
+
+PR #4 (https://github.com/k41x0/k41-nexus-prototype/pull/4) squash merged to `main@93975801a7792a7b3c03bef68e6c6159fa15548b`, tree `f5c4468c24a6398af3478d706decb07f576f362c`, identical to verified PR head `1347da14803637d356e145cfd85222ff67010eb6` tree. Main tree is complete: 934 entries, 805 blobs, 129 trees, truncated=false. Compared to pre-publication `386365e637e15dccaba35ceb6dea860ef0ffdb1d`: one added document, ten modified documents, zero deleted files, zero non-documentation changes. All eleven committed files re-fetched and blob identities matched. The 103 ledger rows intentionally preserve the pre-publication snapshot; the following delta accounts for the changed documentation and added ledger.
+
+| Path | Published blob SHA |
+|---|---|
+| `docs/current-architecture/adapters/DEPENDENCIES.md` | `29c0d3687b4b2da78db37f1dee637abe51c28017` |
+| `docs/current-architecture/e2e/README.md` | `b0e6d4211d190d7b2b80147191269fb80122039c` |
+| `docs/current-architecture/github-ci/README.md` | `d7b5475c03dbe55481e5a56bebfef723ba654394` |
+| `docs/current-architecture/governance/AUDIT-REGISTER.md` | `3ade581624294fae1946ac17fd90e5873e452475` |
+| `docs/current-architecture/governance/EVIDENCE-LOG.md` | `52e97e7df7102e7406a6e21ad8c40eeb232e1301` |
+| `docs/current-architecture/governance/README.md` | `d7275d06345e9482738f7165705bc54cfd8411a3` |
+| `docs/current-architecture/governance/REPOSITORY-WIDE-COVERAGE-RECONCILIATION.md` | `6e77d7eb5e317dac85947d33ac60f3c3bd8ef988` |
+| `docs/current-architecture/governance/modules/infrastructure.md` | `2fe1c0faa8c552cbd48eaffef5f3ad2b6fdb225e` |
+| `docs/current-architecture/governance/modules/system-dependency-map.md` | `feb986a2c0d24fbaa25f7a44a97b37c3c1c906d9` |
+| `docs/current-architecture/webview-ui/MODULE-OVERVIEW.md` | `e076f26a6775239d23df31613d5ffd72624217fe` |
+| `docs/current-architecture/webview-ui/README.md` | `0b0bcb58301505f98d276268eaedc411927d46bc` |
+
+No test/build/runtime execution or source changes. This records the completed PR #4 publication, not the identity of this subsequent evidence-log append itself.
