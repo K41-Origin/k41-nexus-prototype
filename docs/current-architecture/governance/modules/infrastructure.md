@@ -33,3 +33,8 @@ When authorized, run the controlled verification plan in this order: YAML/action
 ## GOV-COVERAGE-001 — repository-wide coverage reconciliation (2026-12-13 Asia/Jakarta)
 
 Root configuration coverage is now documented in [coverage ledger](../REPOSITORY-WIDE-COVERAGE-RECONCILIATION.md), including local Git hook observations O1/O2, tooling consumers, Knip scope, and icon structure. No executable verification or fixes claimed. Preserve existing BUILD findings; O3 extends BUILD-005 context.
+
+
+## GOV-DEPMAP-005 — feature grouping and conditional removal impact (2026-12-14 Asia/Jakarta)
+
+Feature-level dependency matrix and named reverse edges recorded in [reachability evidence](../../TARGETED-REACHABILITY-EVIDENCE.md). BUILD-015 is OPEN in scripts owner; actual bundle/package output, native PTY platform behavior, SBOM/license and executable verification remain OPEN. ws declaration corrected, exclusive use unproven. No source or config changes.

@@ -32,7 +32,7 @@ The root CLI bundle external list in `esbuild.js` explicitly matches the Fastify
 |---|---|---|
 | `fastify`, `@fastify/cors`, `@fastify/static`, `@fastify/websocket` | dependencies | HTTP/WebSocket server; duplicated workspace declaration alongside root package runtime deps |
 | `@xterm/headless`, `@xterm/addon-serialize` | dependencies | Terminal screen model and replay/serialization |
-| `ws` | dependencies | WebSocket runtime/type ecosystem; exact direct runtime call sites were not exhaustively mapped in this pass |
+| `ws` | devDependencies | Declared in server/package.json:8–13; direct test consumers httpServerWs.test.ts:5 and terminalRoutes.test.ts:17 verified. Exclusive test-only use and final artifact placement remain OPEN. |
 | `vitest`, `allure-vitest`, `@types/ws` | devDependencies | Server unit tests and reporting/type support |
 
 ## Webview workspace dependencies
@@ -102,3 +102,8 @@ The union contains 810 reachable installed package paths. Two additional `node_m
 The repository source import graph has now been statically inventoried across 334 TypeScript/JavaScript modules in `adapters/` (8), `core/src/` (27), `server/src/` (74), `webview-ui/src/` (214) and `scripts/` (11). The cross-layer direction and build-only asset edges are owned by [System Dependency Map](../SYSTEM-DEPENDENCY-MAP.md#10-source-import-graph--gov-depmap-003-2026-11-26). This inventory complements, but does not replace, the 816-record npm lockfile closure in GOV-DEPMAP-002.
 
 **Still OPEN:** compare source imports and variable runtime module lookup with esbuild/Vite metafiles and actual npm/VSIX contents; verify runtime external package reachability, optional native PTY installation, SBOM and license evidence. No build, package, dependency install or runtime verification was executed.
+
+
+## GOV-DEPMAP-005 — feature grouping and conditional removal impact (2026-12-14 Asia/Jakarta)
+
+Corrected declaration against server/package.json blob `f3e7e63e1920d6804eec70c5104914c436269351`; see [reachability evidence](../TARGETED-REACHABILITY-EVIDENCE.md). No dependency removal or runtime classification inferred from manifest alone.

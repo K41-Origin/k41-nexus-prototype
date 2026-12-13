@@ -1754,3 +1754,8 @@ PR #4 (https://github.com/k41x0/k41-nexus-prototype/pull/4) squash merged to `ma
 | `docs/current-architecture/webview-ui/README.md` | `0b0bcb58301505f98d276268eaedc411927d46bc` |
 
 No test/build/runtime execution or source changes. This records the completed PR #4 publication, not the identity of this subsequent evidence-log append itself.
+
+
+## GOV-DEPMAP-005 — feature grouping and conditional removal impact (2026-12-14 Asia/Jakarta)
+
+Source/documentation snapshot main@d9f6d990956e64ddaf0d77b33abe7e0c20b8e3a0, tree 438a5eef83718cedbc4588d7f795799b41c42ba7, 934 entries/805 blobs, not truncated. Previous four module ledger comparison 630/630 at same HEAD, existing GOV-DEPMAP-002/003/004 and coverage publication reused. Original initial evidence draft recovered, retained in supporting ledger. Named source references from prior continuation and targeted rechecks consolidated into 97 reverse-consumer rows; 334 exact path/blob pairs classified with inferred group labels. 13 feature groups and conditional removal gates completed for named scope; historical five entry-point closure totals retained as DOC-RECORDED, full original adjacency not persisted; exhaustive reverse and actual bundle/runtime evidence OPEN. BUILD-015 assigned in Scripts Audit after checking existing BUILD IDs, ws manifest category corrected; no prior finding closed. No source/config/dependency, test/build/lint/Knip/package/runtime/CI operation. PR #2 untouched. Publication and tree/readback verification follow. Next: candidate-specific removal impact checks based on explicit target architecture and authorized technical baseline.
